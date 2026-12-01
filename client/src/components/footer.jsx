@@ -21,20 +21,6 @@ function Footer() {
         )}
       </footer>
       <section className="sub-footer">
-        Website built by:{" "}
-        <a href="https://github.com/hannahschwen" target="_blank">
-          Hannah Schwen,
-        </a>{" "}
-        <a href="https://github.com/Kalink52" target="_blank">
-          Micah Cox,
-        </a>{" "}
-        <a href="https://github.com/swokamoto" target="_blank">
-          Scott Okamoto,
-        </a>
-        {" and "}
-        <a href="https://github.com/TheLuckiestLlama" target="_blank">
-          Daniel Hudson
-        </a>
       </section>
     </>
   );
